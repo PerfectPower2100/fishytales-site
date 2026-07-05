@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arty greeting cards with an Easter theme, featuring original artwork.">
+<meta name="theme-color" content="#7bbd4b">
+<title>Arty Greeting Cards (Easter) | FishyTales Storybooks</title>
+<link rel="icon" href="../images/logo.png">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <a class="logo" href="../index.html"><img src="../images/logo.png" alt="FishyTales Storybooks logo"></a>
+    <nav>
+      <a href="../index.html">HOME</a>
+      <a href="../shop.html">SHOP ALL</a>
+      <a href="../shop.html#books">STORY BOOKS</a>
+      <a class="btn" href="../shop.html">Shop Now</a>
+    </nav>
+  </div>
+</header>
+<section class="product-page"><div class="container">
+  <p class="crumbs"><a href="../shop.html">Arty Greeting Cards</a> &gt; Arty Greeting Cards (Easter)</p>
+  <div class="product-wrap">
+    <div class="gallery">
+      <div class="main"><img id="mainimg" src="../images/card-6.jpg" alt="Arty Greeting Cards (Easter)"></div>
+      <div class="thumbs"><img src="../images/card-6.jpg" alt="Arty Greeting Cards (Easter) photo 1" class="active" onclick="swap(this)"></div>
+    </div>
+    <div class="pinfo">
+      <h1>Arty Greeting Cards (Easter)</h1>
+      <span class="price">A$3.00</span><br>
+      <h3>Description</h3>
+      <p>Arty greeting cards with an Easter theme, featuring original artwork.</p>
+      
+      <div class="buy">
+        <!-- TODO: replace # with this product's Square payment link (Square app > Items > Payment Links) -->
+        <a class="btn btn-gold" href="#" data-square-link="TODO">Buy now - A$3.00</a>
+        <a class="btn" href="mailto:raffi_fairy@hotmail.com?subject=Order%20enquiry:%20Arty Greeting Cards (Easter)">Order by email</a>
+        <p class="note">Secure payment powered by Square. You can also pay in person at markets and events.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section class="related"><div class="container">
+  <h2>Shop other items you might like</h2>
+  <div class="grid"><div class="card"><a href="../product/arty-greeting-cards.html">
+  <img src="../images/card-1.jpg" alt="Arty Greeting cards" loading="lazy">
+  <div class="card-body"><h3>Arty Greeting cards</h3><span class="price">A$3.00</span><span class="shop">Shop Now &gt;</span></div>
+</a></div><div class="card"><a href="../product/arty-greeting-cards-book-illustrations.html">
+  <img src="../images/card-8.jpg" alt="Arty Greeting Cards (Book Illustrations)" loading="lazy">
+  <div class="card-body"><h3>Arty Greeting Cards (Book Illustrations)</h3><span class="price">A$3.00</span><span class="shop">Shop Now &gt;</span></div>
+</a></div><div class="card"><a href="../product/arty-greeting-cards-still-life.html">
+  <img src="../images/card-3.jpg" alt="Arty Greeting Cards (Still Life)" loading="lazy">
+  <div class="card-body"><h3>Arty Greeting Cards (Still Life)</h3><span class="price">A$3.00</span><span class="shop">Shop Now &gt;</span></div>
+</a></div></div>
+</div></section>
+<script>
+function swap(t){document.getElementById('mainimg').src=t.src;
+document.querySelectorAll('.thumbs img').forEach(i=>i.classList.remove('active'));t.classList.add('active');}
+</script>
+<footer>
+  <div class="container">
+    <div class="foot-in">
+      <img src="../images/logo.png" alt="FishyTales Storybooks logo" style="width:70px;border-radius:50%">
+      <div class="foot-nav">
+        <a href="../index.html">Home</a>
+        <a href="../shop.html">Shop All</a>
+        <a href="../shop.html#cards">Greeting Cards</a>
+      </div>
+      <div class="social">
+        <a href="mailto:raffi_fairy@hotmail.com" aria-label="Email">&#9993;</a>
+        <a href="https://www.facebook.com/@cinziafabrizio" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/@fishytales_storybooks" aria-label="Instagram">in</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 FishyTales Storybooks</p>
+  </div>
+</footer>
+</body>
+</html>
